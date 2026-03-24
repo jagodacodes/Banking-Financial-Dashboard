@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+.Select-control {
+    border-radius: 8px !important;
+    border-color: #e0e0e0 !important;
+}
+
+.Select-control:hover {
+    border-color: #aaa !important;
+}
+
+.rc-slider-track {
+    background-color: #1a1a2e !important;
+}
+
+.rc-slider-handle {
+    border-color: #1a1a2e !important;
+}
